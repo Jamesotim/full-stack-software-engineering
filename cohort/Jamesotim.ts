@@ -9,11 +9,12 @@ interface CohortMember {
 const member: CohortMember = {
   name: "James Otima",
   location: "Kenya",
-  goals: [
-    "Learn TypeScript",
-    "Become a Full-Stack Software Engineer",
-    "Build useful software applications"
-  ],
+ goals: [
+  "Learn TypeScript",
+  "Become a Full-Stack Software Engineer",
+  "Build useful software applications",
+  "Contribute to the PLP cohort"
+],
   githubUrl: "https://github.com/Jamesotim"
 };
 
